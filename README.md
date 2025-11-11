@@ -1,0 +1,1 @@
+# Python-Django-Static-folder-configuration-
